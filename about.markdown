@@ -24,7 +24,7 @@ Currently in Mexico City.
 
 # Contact
 
-I am open to short-term, contract, consulting opportunities in IT, photography, and finance. Please feel free to contact me using the form below if you have a project idea or just want to reach out. Thanks!
+I am open to short-term, contract, consulting opportunities in IT, photography, and finance. Feel free to contact me using the form below if you have a project idea or just want to reach out. Thanks!
 
 For my professional résumé, see [LinkedIn](https://www.linkedin.com/in/hiattzhao/).
 
