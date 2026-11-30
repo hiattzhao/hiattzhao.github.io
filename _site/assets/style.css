@@ -27,6 +27,35 @@ h2, h3, h4 {
   padding: 0.25rem 1rem;
 }
 
+#results-container {
+  list-style: none;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--border-color, #d1d5db);
+  border-radius: 12px;
+  background: var(--surface-color, #ffffff);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+#results-container:empty {
+  display: none;
+}
+
+#results-container li + li {
+  border-top: 1px solid var(--border-color, #e5e7eb);
+}
+
+#results-container a {
+  display: block;
+  padding: 0.75rem 0.25rem;
+  border-radius: 6px;
+}
+
+#results-container a:hover,
+#results-container a:focus-visible {
+  color: var(--accent-hover, #1d4ed8);
+  background: var(--tag-bg, #f3f4f6);
+}
+
 #post-list li {
   margin: 0.25rem 0;
 }
