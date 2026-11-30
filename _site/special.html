@@ -133,11 +133,39 @@
 
     <div class="footer-col-wrapper"></div>
     <div style="margin-top: 20px; text-align: center; font-style: italic;">
-      Updated: November 28, 2026
+      Updated: <time id="latest-commit-date">Loading...</time>
     </div>
   </div>
 
   </div>
+
+  <script>
+    fetch('https://api.github.com/repos/hiattzhao/hiattzhao.github.io/commits?per_page=1')
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`GitHub API request failed: ${response.status}`);
+        }
+        return response.json();
+      })
+      .then(commits => {
+        const date = commits[0]?.commit?.committer?.date;
+        if (!date) {
+          throw new Error('Latest commit date is missing from the GitHub API response');
+        }
+        const element = document.getElementById('latest-commit-date');
+        element.dateTime = date;
+        element.textContent = new Intl.DateTimeFormat('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+          timeZone: 'UTC'
+        }).format(new Date(date));
+      })
+      .catch(error => {
+        console.error('Unable to load the latest GitHub commit date:', error);
+        document.getElementById('latest-commit-date').textContent = 'Unavailable';
+      });
+  </script>
 
 </footer></body>
 
