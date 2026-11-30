@@ -44,7 +44,6 @@ I'm also on [500px.com](https://500px.com/p/hiattzhao) where I license my photog
 # Publications
 
 - 2026: Architecture Perspective: The Ambré Collection ([Blurb hardcover photo book and PDF](https://www.blurb.com/b/12839348-architecture-perspective-the-ambr-collection))
-- 2020: Zhaoism - The Autobiography of Hiatt Zhao: The First 25 Years ([Kindle ebook](https://www.amazon.com/dp/B08P2S9S26) and [paperback from Amazon](https://www.amazon.com/dp/B08P1HM3BD))
 - 2009: The Artistic Portfolio of Hiatt Zhao (out of print)
 - 2007: Teenage American Travel: Around the US in 45 Days (out of print)
 - 2005-2006, Spring 2005, Fall 2004, Spring 2004: LOGOS (archived at the University of Rochester libraries)

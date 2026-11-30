@@ -87,6 +87,32 @@ img + em {
   color: var(--text-color, #6b7280);
 }
 
+.book {
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.book img {
+  display: block;
+  width: min(100%, 220px);
+  height: auto;
+  margin: 0 auto;
+}
+
+.book-architecture img {
+  width: min(100%, 260px);
+}
+
+.book-caption {
+  margin: 0.75rem auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.book-caption li {
+  margin: 0 auto;
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

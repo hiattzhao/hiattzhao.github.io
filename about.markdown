@@ -9,16 +9,38 @@ permalink: /about
 </div>
 <br>
 
+# NOW
+
+Currently in Mexico City.
+-- _Updated: November 8, 2026_
+
+<br>
+
+# About
+
 I have a passion for the visual arts and I've been exhibiting my photographs in galleries for over twenty years. Along with a scientific mind, I worked as a web developer and an application engineer.
 
 In my spare time, I love to travel, read positive psychology, business, and finance books. I also like to write, hike, play the guitar, and learn Chinese.
 
 <br>
 
-# NOW
+# Books
 
-Currently in Mexico City.
--- _Updated: November 8, 2026_
+<div class="book book-architecture">
+  <a href="https://www.blurb.com/b/12839348-architecture-perspective-the-ambr-collection"><img src="/assets/photos/books/architecture-perspective.png" alt="Architecture Perspective"></a>
+  <ul class="book-caption">
+    <li>Architecture Perspective: The Ambré Collection</li>
+    <li><a href="https://www.blurb.com/b/12839348-architecture-perspective-the-ambr-collection">Blurb hardcover photo book and PDF</a></li>
+  </ul>
+</div>
+
+<div class="book">
+  <a href="https://www.amazon.com/dp/B08P1HM3BD"><img src="/assets/photos/books/zhaoism.png" alt="Zhaoism"></a>
+  <ul class="book-caption">
+    <li>Zhaoism - The Autobiography of Hiatt Zhao: The First 25 Years</li>
+    <li><a href="https://www.amazon.com/dp/B08P2S9S26">Kindle ebook</a> and <a href="https://www.amazon.com/dp/B08P1HM3BD">paperback from Amazon</a></li>
+  </ul>
+</div>
 
 <br>
 
