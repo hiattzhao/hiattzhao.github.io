@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: default
 ---
 
 <div style="margin:25px">
