@@ -5,8 +5,8 @@ permalink: /travelog
 ---
 
 <h1>Travelog</h1>
-<h2>backpacking and bicycling adventures<br><span style="font-size: 0.8em;">with some personal finance</span></h2>
-<h3><span>{{ site.posts | size }}</span> Posts</h3>
+<h2>my backpacking and bicycling adventures<br><span style="font-size: 0.8em;">with some personal finance</span></h2>
+<p style="text-align:center"><span>({{ site.posts | size }}</span> posts)</p>
 
 <!-- HTML elements for search -->
 <input type="text" id="search-input" placeholder="Search blog posts...">
