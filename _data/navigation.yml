@@ -1,5 +1,5 @@
 - title: "travelog"
-  url: "/"
+  url: "/travelog"
 - title: "photo"
   sublinks:
     - title: "abstract"
@@ -8,9 +8,5 @@
       url: "/nature"
     - title: "travel"
       url: "/travel"
-    - title: "cv"
-      url: "/cv"
-- title: "code"
-  url: "/code"
 - title: "about"
   url: "/about"

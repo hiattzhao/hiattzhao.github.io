@@ -56,11 +56,11 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 header_pages:
-- travelog.markdown
-- abstract.markdown
-- nature.markdown
-- travel.markdown
-- about.markdown
+# - travelog.markdown
+# - abstract.markdown
+# - nature.markdown
+# - travel.markdown
+# - about.markdown
 
 # paginate: 12
 # paginate_path: "/page:num/"
