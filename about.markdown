@@ -4,9 +4,23 @@ title: about
 permalink: /about
 ---
 
-<div style="margin:25px">
+<!-- <div style="margin:25px">
   <img src="/assets/photos/self.jpg" id="portrait" alt="Hiatt Zhao self portrait">
 </div>
+<br> -->
+
+# About
+
+Made in China and assembled in the USA, I was born in Beijing and moved to the US in 1995 when I was 11 years old.
+
+After receiving a public education in Madison, NJ, I spent the 2003 summer between high school and college traveling across the United States. After 45 days riding Greyhound buses, I captured over 6000 photographs using my Olympus C3040Z camera and visited over 30 cities. Consequently, this trip had a profound effect on my photography interest.
+
+I never formally studied photography and I was educated in chemistry (BA) and finance (MS) at the University of Rochester in Rochester, NY. I didn't use any of my degrees and worked as [a web application developer and an application engineer](/code).
+
+Photography remains as my primary interest for over 20 years. I am best known for my abstract architecture reflection series. I capture these "hidden" urban images that everyone has the opportunity to see if they just look up once in a while. I don't do too much post-processing except to enhance the colors and do a little bit of cropping, if that's needed. My photographs often exhibit a sense of balance, saturated coloration, geometric patterns, juxtaposition between elements, and imperfections that make each image its own. The lack of GPS locations also make my images unique in that it's hard for me to retake the same photograph again.
+
+Moreover, my photos have been exhibited in galleries since I was 19 years old. Collectors often include leaders of corporations and private institutions have also used my photographs commercially.
+
 <br>
 
 # NOW
@@ -16,20 +30,13 @@ Currently in Mexico City.
 
 <br>
 
-# About
-
-I have a passion for the visual arts and I've been exhibiting my photographs in galleries for over twenty years. Along with a scientific mind, I worked as a web developer and an application engineer.
-
-In my spare time, I love to travel, read positive psychology, business, and finance books. I also like to write, hike, play the guitar, and learn Chinese.
-
-<br>
-
 # Books
 
 <div class="book book-architecture">
   <a href="https://www.blurb.com/b/12839348-architecture-perspective-the-ambr-collection"><img src="/assets/photos/books/architecture-perspective.png" alt="Architecture Perspective"></a>
   <ul class="book-caption">
-    <li>Architecture Perspective: The Ambré Collection</li>
+    <li><h3>Architecture Perspective: The Ambré Collection</h3></li>
+    <li>This books contains the 30 photographs that were exhibited at the Ambré Gallery in Bethlehem, PA, in 2007. It was Hiatt Zhao's first solo photography exhibition when he was 23 years old. Most of the photographs were from his summer 2003 solo bus trip around the United States.</li>
     <li><a href="https://www.blurb.com/b/12839348-architecture-perspective-the-ambr-collection">Blurb hardcover photo book and PDF</a></li>
   </ul>
 </div>
@@ -37,7 +44,8 @@ In my spare time, I love to travel, read positive psychology, business, and fina
 <div class="book">
   <a href="https://www.amazon.com/dp/B08P1HM3BD"><img src="/assets/photos/books/zhaoism.png" alt="Zhaoism"></a>
   <ul class="book-caption">
-    <li>Zhaoism - The Autobiography of Hiatt Zhao: The First 25 Years</li>
+    <li><h3>Zhaoism - The Autobiography of Hiatt Zhao: The First 25 Years</h3></li>
+    <li>This book details the first 25 years of Hiatt Zhao through an interview styled writing. It chronicles the ups and downs of Hiatt's life from his birth in China to his adopted country, the United States, where he completed his public education and college.</li>
     <li><a href="https://www.amazon.com/dp/B08P2S9S26">Kindle ebook</a> and <a href="https://www.amazon.com/dp/B08P1HM3BD">paperback from Amazon</a></li>
   </ul>
 </div>
@@ -45,12 +53,6 @@ In my spare time, I love to travel, read positive psychology, business, and fina
 <br>
 
 # Contact
-
-I am open to short-term, contract, consulting opportunities in IT, photography, and finance. Feel free to contact me using the form below if you have a project idea or just want to reach out. Thanks!
-
-For my professional résumé, see [LinkedIn](https://www.linkedin.com/in/hiattzhao/).
-
-<br>
 
 <form action="https://formsubmit.co/e78a3eecd44f450fb81e033a2269a425" method="POST">
   <label for="name">Name</label>

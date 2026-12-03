@@ -20,7 +20,7 @@
 
 title: Hiatt Zhao
 email: hiattzhao@gmail.com
-description: portfolio of hiatt zhao
+description: photography portfolio of hiatt zhao
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://hiattzhao.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: hiattzhao
@@ -33,7 +33,7 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-  - jekyll-paginate
+  # - jekyll-paginate
   # - jekyll-redirect-from
 
 # Exclude from processing.
@@ -56,11 +56,11 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 header_pages:
-# - travelog.markdown
-# - abstract.markdown
-# - nature.markdown
-# - travel.markdown
-# - cv.markdown
+- travelog.markdown
+- abstract.markdown
+- nature.markdown
+- travel.markdown
+- about.markdown
 
-paginate: 12
-paginate_path: "/page:num/"
+# paginate: 12
+# paginate_path: "/page:num/"

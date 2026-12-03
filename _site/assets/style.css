@@ -107,10 +107,15 @@ img + em {
   margin: 0.75rem auto 0;
   padding: 0;
   list-style: none;
+  text-align: left;
 }
 
 .book-caption li {
   margin: 0 auto;
+}
+
+.book-caption li:last-child {
+  text-align: center;
 }
 
 .cards {

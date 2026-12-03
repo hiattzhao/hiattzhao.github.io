@@ -1,10 +1,12 @@
 ---
-layout: default
-title: all posts
-permalink: /all
+layout: page
+title: travelog
+permalink: /travelog
 ---
 
-<h1>All <span>{{ site.posts | size }}</span> Posts</h1>
+<h1>Travelog</h1>
+<h2>backpacking and bicycling adventures<br><span style="font-size: 0.8em;">with some personal finance</span></h2>
+<h3><span>{{ site.posts | size }}</span> Posts</h3>
 
 <!-- HTML elements for search -->
 <input type="text" id="search-input" placeholder="Search blog posts...">
