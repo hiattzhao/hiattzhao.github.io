@@ -38,110 +38,110 @@ Yesterday, I woke up late again and missed the walking tour. I had some deliciou
 
 I have to switch rooms at the hostel because I extended until the 29th so I have to check out at 11 AM. I booked the Viajero CDMX Centro Hostel from October 29 to November 3. Benito was right about the prices. I paid close to US$500 for the five nights at Viajero. The most I’ve paid for any hostel stays.
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX1.webp)
+![](/assets/blog/2026/10/23/2026MX1.webp)
 *Hostel rooftop bar view*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX2.webp)
+![](/assets/blog/2026/10/23/2026MX2.webp)
 *On the gondola in Bosque de Chapultepec*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX3.webp)
+![](/assets/blog/2026/10/23/2026MX3.webp)
 *Museo Casa Presidencial Lázaro Cárdenas*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX4.webp)
+![](/assets/blog/2026/10/23/2026MX4.webp)
 *Looking presidential*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX5.webp)
+![](/assets/blog/2026/10/23/2026MX5.webp)
 *The lobby*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX6.webp)
+![](/assets/blog/2026/10/23/2026MX6.webp)
 *Models of skulls on the walls of the lobby*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX7.webp)
+![](/assets/blog/2026/10/23/2026MX7.webp)
 *Ancient aquaduct*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX8.webp)
+![](/assets/blog/2026/10/23/2026MX8.webp)
 *The walking group*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX9.webp)
+![](/assets/blog/2026/10/23/2026MX9.webp)
 *Monumental Fuente de Nezahualcóyotl*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX10.webp)
+![](/assets/blog/2026/10/23/2026MX10.webp)
 *Very friendly squirrels*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX11.webp)
+![](/assets/blog/2026/10/23/2026MX11.webp)
 *Dorilocos*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX12.webp)
+![](/assets/blog/2026/10/23/2026MX12.webp)
 *Dorilocos group picture*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX13.webp)
+![](/assets/blog/2026/10/23/2026MX13.webp)
 *The lake at Bosque de Chapultepec*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX14.webp)
+![](/assets/blog/2026/10/23/2026MX14.webp)
 *Getting ready for the Day of the Dead parade*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX15.webp)
+![](/assets/blog/2026/10/23/2026MX15.webp)
 *Alameda Central*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX16.webp)
+![](/assets/blog/2026/10/23/2026MX16.webp)
 *Pulque*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX17.webp)
+![](/assets/blog/2026/10/23/2026MX17.webp)
 *Having some street corn*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX18.webp)
+![](/assets/blog/2026/10/23/2026MX18.webp)
 *Madero street*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX19.webp)
+![](/assets/blog/2026/10/23/2026MX19.webp)
 *Me and Gerardo*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX20.webp)
+![](/assets/blog/2026/10/23/2026MX20.webp)
 *Another view from the rooftop bar*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX21.webp)
+![](/assets/blog/2026/10/23/2026MX21.webp)
 *The smallest Chinatown in the world*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX22.webp)
+![](/assets/blog/2026/10/23/2026MX22.webp)
 *Palacio de Bellas Artes*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX23.webp)
+![](/assets/blog/2026/10/23/2026MX23.webp)
 *Shop stands in Zócalo*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX24.webp)
+![](/assets/blog/2026/10/23/2026MX24.webp)
 *Maria and Piña*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX25.webp)
+![](/assets/blog/2026/10/23/2026MX25.webp)
 *Me and Tanja*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX26.webp)
+![](/assets/blog/2026/10/23/2026MX26.webp)
 *Drum dancing at La Burra Blanca del 56*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX27.webp)
+![](/assets/blog/2026/10/23/2026MX27.webp)
 *Tanja and Gerardo dancing in Cultural Roots*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX28.webp)
+![](/assets/blog/2026/10/23/2026MX28.webp)
 *Street tacos*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX29.webp)
+![](/assets/blog/2026/10/23/2026MX29.webp)
 *Coyolxauhqui*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX30.webp)
+![](/assets/blog/2026/10/23/2026MX30.webp)
 *Museo Nacional De Arte (MUNAL)*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX31.webp)
+![](/assets/blog/2026/10/23/2026MX31.webp)
 *A Diego Rivera painting*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX32.webp)
+![](/assets/blog/2026/10/23/2026MX32.webp)
 *Cool sculpture*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX33.webp)
+![](/assets/blog/2026/10/23/2026MX33.webp)
 *Inside Museo Nacional De Arte (MUNAL)*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX34.webp)
+![](/assets/blog/2026/10/23/2026MX34.webp)
 *Staircase inside the museum*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX35.webp)
+![](/assets/blog/2026/10/23/2026MX35.webp)
 *A very nice painting*
 
-![](/hiattzhao.github.io/assets/blog/2026/10/23/2026MX37.webp)
+![](/assets/blog/2026/10/23/2026MX37.webp)
 *View from the hostel rooftop bar pointing west*

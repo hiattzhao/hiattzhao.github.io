@@ -1,6 +1,6 @@
 - title: "travelog"
   url: "/travelog"
-- title: "photo"
+- title: "photography"
   sublinks:
     - title: "abstract"
       url: "/abstract"
