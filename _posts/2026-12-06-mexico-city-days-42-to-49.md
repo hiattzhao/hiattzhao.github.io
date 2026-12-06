@@ -127,4 +127,4 @@ I'm not sure what I should do for the rest of the day today since I already went
 *A drum dance was going on in the square in front of the basilica plaza.*
 
 ![](/assets/blog/2026/12/06/2026MexicoCity35.webp)
-*The crowded plaza with the carrillon in front of the basilica*
+*The crowded plaza with the carillon in front of the basilica*
