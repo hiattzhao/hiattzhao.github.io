@@ -48,9 +48,6 @@ After taking a tuk-tuk back to San Juan I didn't explore much, instead I chatted
 ![](/assets/blog/2026/12/22/2026LakeAtitlan10.webp)
 *Sunset from the pier in Panajachel*
 
-![](/assets/blog/2026/12/22/2026LakeAtitlan11.webp)
-*Another view*
-
 ![](/assets/blog/2026/12/22/2026LakeAtitlan12.webp)
 *Street night scene*
 
