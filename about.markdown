@@ -25,8 +25,8 @@ Moreover, my photos have been exhibited in galleries since I was 19 years old. C
 
 # NOW
 
-I'm currently traveling in Latin America. See [my travelog](/travelog).
--- _Updated: December 3, 2026_
+I'm currently Pittsburgh, PA.
+-- _Updated: December 25, 2026_
 
 <br>
 
