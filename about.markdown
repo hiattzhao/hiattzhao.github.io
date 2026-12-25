@@ -25,7 +25,7 @@ Moreover, my photos have been exhibited in galleries since I was 19 years old. C
 
 # NOW
 
-I'm currently Pittsburgh, PA.
+I'm currently in Pittsburgh, PA.
 -- _Updated: December 25, 2026_
 
 <br>
